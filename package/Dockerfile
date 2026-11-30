@@ -11,7 +11,7 @@ ARG BCI_VERSION=16.0
 # ── Stage 1: Compile ──────────────────────────────────────────────────────────
 # Pinned to the build host so the Go compiler runs natively and cross-compiles
 # for TARGETOS/TARGETARCH instead of running under QEMU.
-FROM --platform=$BUILDPLATFORM rancher/hardened-build-base:v1.27.4b1 AS builder
+FROM --platform=$BUILDPLATFORM rancher/hardened-build-base:v1.27.4b2 AS builder
 
 WORKDIR /build
 
