@@ -18,7 +18,7 @@ require (
 	github.com/DirIO-S3/dirio/sdk v0.0.0
 	github.com/brutella/dnssd v1.2.14
 	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/go-chi/chi/v5 v5.5.0
